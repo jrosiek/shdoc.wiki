@@ -1,3 +1,5 @@
 My test page 2
 
 link:foobar-page[Label]
+
+link:boobar/fizz[Fizz]
