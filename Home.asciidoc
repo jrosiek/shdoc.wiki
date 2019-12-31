@@ -1,1 +1,3 @@
 Welcome to the shdoc wiki!
+
+image::wizard.jpg[Wizard]
