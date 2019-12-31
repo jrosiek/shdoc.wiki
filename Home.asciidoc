@@ -1,5 +1,5 @@
 Welcome to the shdoc wiki!
 
-image::wizard.jpg[Wizard]
+image::wizard.jpg[Wizard,align="center"]
 
 image::img/1.png[Test]
